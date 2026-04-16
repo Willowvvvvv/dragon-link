@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+data/state.json
+data/history.jsonl
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
+*.wav
+*.mp3
+firmware/config.py
